@@ -1,0 +1,11 @@
+Company_ID,Prediction,Bankruptcy_Probability (%),Risk_Level,Confidence (%)
+1,Not Bankrupt,2.25,Low,95.5
+2,Not Bankrupt,2.5,Low,95.0
+3,Not Bankrupt,3.12,Low,93.75
+4,Bankrupt,17.75,Low,64.5
+5,Bankrupt,21.5,Low,57.0
+6,Bankrupt,15.0,Low,70.0
+7,Bankrupt,20.38,Low,59.25
+8,Bankrupt,15.5,Low,69.0
+9,Not Bankrupt,11.38,Low,77.25
+10,Not Bankrupt,12.75,Low,74.5
